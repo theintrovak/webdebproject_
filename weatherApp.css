@@ -1,0 +1,109 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(45deg, #ff2f2f, #0011ff);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.container{
+    background-color: #00000024;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.5s ease;
+    
+    
+}
+.container:hover{
+    background-color: #00000024;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.753);
+    text-align: center;
+    transform: scale(1.1);
+
+
+
+}
+
+.hidden{
+    display: none;
+  }
+
+.btn-two {
+  color: #000000;
+  transition: all 0.5s;
+  position: relative; 
+  background-color: #ff2f2f00;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  overflow: hidden;
+  z-index: 1;
+  color: #ffffff;
+
+}
+.btn-two span {
+  z-index: 2; 
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: 100%; 
+}
+.btn-two::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  transition: all 0.5s;
+  border: 1px solid rgb(255, 0, 0);
+  background-color: rgba(0, 0, 0, 0);
+}
+.btn-two::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  transition: all 0.5s;
+  border: 1px solid rgb(64, 12, 219);
+  background-color: rgba(0, 234, 255, 0);
+}
+.btn-two:hover::before {
+  transform: rotate(-45deg);
+  background-color: rgba(255,255,255,0);
+}
+.btn-two:hover::after {
+  transform: rotate(45deg);
+  background-color: rgba(255,255,255,0);
+}
+input{
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    margin-right: 10px;
+    background-color: #0000005c;
+    
+}
+::placeholder{
+    color: #ffffff;
+}
+.heading{
+    color: #ffffff;
+    transition: transform 0.5s ease;
+    position: relative;
+    cursor: pointer;
+}
+.heading:hover{
+    transform: scale(1.05);
+}
